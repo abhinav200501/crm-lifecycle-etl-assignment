@@ -1,0 +1,16 @@
+lead_id,lifecycle_stage,assigned_team,priority,routing_reason,lead_score
+L0001,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,19
+L0015,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,29
+L0030,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,14
+L0038,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,37
+L0049,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,19
+L0055,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,15
+L0056,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,42
+L0062,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,14
+L0075,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,34
+L0092,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,25
+L0106,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,29
+L0119,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,4
+L0152,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,25
+L0162,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,21
+L0240,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,4

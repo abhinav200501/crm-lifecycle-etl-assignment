@@ -1,0 +1,12 @@
+lead_id,lifecycle_stage,assigned_team,priority,routing_reason,lead_score
+L0063,Opportunity,Enterprise Sales,P2,Customer has an active sales opportunity,71
+L0078,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 57,57
+L0094,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 71,71
+L0109,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 51,51
+L0153,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 61,61
+L0178,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 69,69
+L0180,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 65,65
+L0195,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 55,55
+L0217,Opportunity,Enterprise Sales,P2,Customer has an active sales opportunity,67
+L0223,Opportunity,Enterprise Sales,P2,Customer has an active sales opportunity,61
+L0226,Opportunity,Enterprise Sales,P2,Customer has an active sales opportunity,49

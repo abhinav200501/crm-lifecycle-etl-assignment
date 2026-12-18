@@ -1,0 +1,13 @@
+lead_id,lifecycle_stage,assigned_team,priority,routing_reason,lead_score
+L0007,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,4
+L0054,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,4
+L0077,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,4
+L0115,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0128,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0164,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0171,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0194,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,4
+L0202,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0210,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,27
+L0230,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,10
+L0237,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2

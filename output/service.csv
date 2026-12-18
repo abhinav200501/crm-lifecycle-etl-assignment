@@ -1,0 +1,8 @@
+lead_id,lifecycle_stage,assigned_team,priority,routing_reason,lead_score
+L0037,At Risk,Service,P1,Customer has high-severity open support tickets,17
+L0118,At Risk,Service,P1,Customer has high-severity open support tickets,22
+L0123,At Risk,Service,P1,Customer has high-severity open support tickets,14
+L0133,At Risk,Service,P1,Customer has high-severity open support tickets,12
+L0139,At Risk,Service,P1,Customer has high-severity open support tickets,16
+L0175,At Risk,Service,P1,Customer has high-severity open support tickets,17
+L0228,At Risk,Service,P1,Customer has high-severity open support tickets,4

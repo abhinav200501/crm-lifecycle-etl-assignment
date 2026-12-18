@@ -1,0 +1,102 @@
+lead_id,lifecycle_stage,assigned_team,priority,routing_reason,lead_score
+L0002,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0003,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0004,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0008,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0010,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0011,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0013,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0014,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0017,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0020,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0023,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0024,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0026,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0027,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0028,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0035,MQL,Marketing Nurture,P2,Marketing engagement score is 30,30
+L0042,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0043,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0044,MQL,Marketing Nurture,P2,Marketing engagement score is 30,30
+L0045,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0046,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0047,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0048,MQL,Marketing Nurture,P2,Marketing engagement score is 46,46
+L0050,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0051,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0052,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0053,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0057,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0059,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0060,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0067,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0068,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0069,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0070,New Lead,Marketing Nurture,P3,New lead with engagement score 24,24
+L0071,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0074,MQL,Marketing Nurture,P2,Marketing engagement score is 32,32
+L0076,New Lead,Marketing Nurture,P3,New lead with engagement score 28,28
+L0079,MQL,Marketing Nurture,P2,Marketing engagement score is 44,44
+L0080,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0082,MQL,Marketing Nurture,P2,Marketing engagement score is 38,38
+L0084,New Lead,Marketing Nurture,P3,New lead with engagement score 6,6
+L0085,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0086,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0089,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0090,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0091,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0095,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0096,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0101,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0105,MQL,Marketing Nurture,P2,Marketing engagement score is 46,46
+L0107,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0112,MQL,Marketing Nurture,P2,Marketing engagement score is 30,30
+L0114,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0117,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0120,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0125,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0126,MQL,Marketing Nurture,P2,Marketing engagement score is 32,32
+L0127,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0131,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0132,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0135,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0137,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0140,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0143,MQL,Marketing Nurture,P2,Marketing engagement score is 32,32
+L0146,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0149,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0150,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0155,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0156,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0157,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0159,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0160,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0161,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0163,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0166,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0167,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0169,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0170,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0176,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0177,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0184,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0186,MQL,Marketing Nurture,P2,Marketing engagement score is 42,42
+L0188,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0189,New Lead,Marketing Nurture,P3,New lead with engagement score 6,6
+L0192,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0193,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0198,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0204,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0206,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0208,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0209,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0211,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0219,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0220,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0225,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0229,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0231,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0232,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0235,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0236,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0238,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0

@@ -1,0 +1,10 @@
+lead_id,lifecycle_stage,assigned_team,priority,routing_reason,lead_score
+L0019,Renewal,Renewals,P1,Contract expires within the next 90 days,10
+L0021,Renewal,Renewals,P1,Contract expires within the next 90 days,14
+L0031,Renewal,Renewals,P1,Contract expires within the next 90 days,32
+L0066,Renewal,Renewals,P1,Contract expires within the next 90 days,24
+L0093,Renewal,Renewals,P1,Contract expires within the next 90 days,45
+L0121,Renewal,Renewals,P1,Contract expires within the next 90 days,14
+L0138,Renewal,Renewals,P1,Contract expires within the next 90 days,25
+L0174,Renewal,Renewals,P1,Contract expires within the next 90 days,21
+L0212,Renewal,Renewals,P1,Contract expires within the next 90 days,27

@@ -1,0 +1,241 @@
+lead_id,lifecycle_stage,assigned_team,priority,routing_reason,lead_score
+L0001,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,19
+L0002,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0003,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0004,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0005,Active Customer,Account Management,P2,Customer has at least one valid order,27
+L0006,Active Customer,Account Management,P2,Customer has at least one valid order,17
+L0007,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,4
+L0008,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0009,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 67,67
+L0010,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0011,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0012,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 51,51
+L0013,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0014,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0015,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,29
+L0016,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,57
+L0017,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0018,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,65
+L0019,Renewal,Renewals,P1,Contract expires within the next 90 days,10
+L0020,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0021,Renewal,Renewals,P1,Contract expires within the next 90 days,14
+L0022,Active Customer,Account Management,P2,Customer has at least one valid order,12
+L0023,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0024,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0025,Lost,Win-back,P2,Lead or opportunity is marked as lost,4
+L0026,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0027,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0028,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0029,Active Customer,Account Management,P2,Customer has at least one valid order,29
+L0030,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,14
+L0031,Renewal,Renewals,P1,Contract expires within the next 90 days,32
+L0032,Active Customer,Account Management,P2,Customer has at least one valid order,8
+L0033,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,51
+L0034,Lost,Win-back,P2,Lead or opportunity is marked as lost,25
+L0035,MQL,Marketing Nurture,P2,Marketing engagement score is 30,30
+L0036,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,71
+L0037,At Risk,Service,P1,Customer has high-severity open support tickets,17
+L0038,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,37
+L0039,Active Customer,Account Management,P2,Customer has at least one valid order,2
+L0040,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,69
+L0041,Active Customer,Account Management,P2,Customer has at least one valid order,2
+L0042,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0043,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0044,MQL,Marketing Nurture,P2,Marketing engagement score is 30,30
+L0045,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0046,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0047,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0048,MQL,Marketing Nurture,P2,Marketing engagement score is 46,46
+L0049,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,19
+L0050,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0051,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0052,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0053,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0054,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,4
+L0055,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,15
+L0056,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,42
+L0057,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0058,Active Customer,Account Management,P2,Customer has at least one valid order,20
+L0059,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0060,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0061,Lost,Win-back,P2,Lead or opportunity is marked as lost,6
+L0062,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,14
+L0063,Opportunity,Enterprise Sales,P2,Customer has an active sales opportunity,71
+L0064,Active Customer,Account Management,P2,Customer has at least one valid order,36
+L0065,Active Customer,Account Management,P2,Customer has at least one valid order,2
+L0066,Renewal,Renewals,P1,Contract expires within the next 90 days,24
+L0067,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0068,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0069,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0070,New Lead,Marketing Nurture,P3,New lead with engagement score 24,24
+L0071,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0072,Lost,Win-back,P2,Lead or opportunity is marked as lost,12
+L0073,Active Customer,Account Management,P2,Customer has at least one valid order,50
+L0074,MQL,Marketing Nurture,P2,Marketing engagement score is 32,32
+L0075,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,34
+L0076,New Lead,Marketing Nurture,P3,New lead with engagement score 28,28
+L0077,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,4
+L0078,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 57,57
+L0079,MQL,Marketing Nurture,P2,Marketing engagement score is 44,44
+L0080,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0081,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,61
+L0082,MQL,Marketing Nurture,P2,Marketing engagement score is 38,38
+L0083,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,65
+L0084,New Lead,Marketing Nurture,P3,New lead with engagement score 6,6
+L0085,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0086,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0087,Lost,Win-back,P2,Lead or opportunity is marked as lost,10
+L0088,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 67,67
+L0089,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0090,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0091,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0092,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,25
+L0093,Renewal,Renewals,P1,Contract expires within the next 90 days,45
+L0094,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 71,71
+L0095,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0096,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0097,Lost,Win-back,P2,Lead or opportunity is marked as lost,6
+L0098,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,65
+L0099,Lost,Win-back,P2,Lead or opportunity is marked as lost,10
+L0100,Active Customer,Account Management,P2,Customer has at least one valid order,4
+L0101,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0102,Active Customer,Account Management,P2,Customer has at least one valid order,2
+L0103,Active Customer,Account Management,P2,Customer has at least one valid order,21
+L0104,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,71
+L0105,MQL,Marketing Nurture,P2,Marketing engagement score is 46,46
+L0106,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,29
+L0107,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0108,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 61,61
+L0109,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 51,51
+L0110,Lost,Win-back,P2,Lead or opportunity is marked as lost,25
+L0111,Active Customer,Account Management,P2,Customer has at least one valid order,2
+L0112,MQL,Marketing Nurture,P2,Marketing engagement score is 30,30
+L0113,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 67,67
+L0114,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0115,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0116,Active Customer,Account Management,P2,Customer has at least one valid order,24
+L0117,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0118,At Risk,Service,P1,Customer has high-severity open support tickets,22
+L0119,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,4
+L0120,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0121,Renewal,Renewals,P1,Contract expires within the next 90 days,14
+L0122,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,55
+L0123,At Risk,Service,P1,Customer has high-severity open support tickets,14
+L0124,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,55
+L0125,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0126,MQL,Marketing Nurture,P2,Marketing engagement score is 32,32
+L0127,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0128,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0129,Active Customer,Account Management,P2,Customer has at least one valid order,2
+L0130,Active Customer,Account Management,P2,Customer has at least one valid order,16
+L0131,MQL,Marketing Nurture,P2,Marketing engagement score is 36,36
+L0132,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0133,At Risk,Service,P1,Customer has high-severity open support tickets,12
+L0134,Lost,Win-back,P2,Lead or opportunity is marked as lost,34
+L0135,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0136,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 67,67
+L0137,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0138,Renewal,Renewals,P1,Contract expires within the next 90 days,25
+L0139,At Risk,Service,P1,Customer has high-severity open support tickets,16
+L0140,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0141,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 59,59
+L0142,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,47
+L0143,MQL,Marketing Nurture,P2,Marketing engagement score is 32,32
+L0144,Active Customer,Account Management,P2,Customer has at least one valid order,19
+L0145,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 47,47
+L0146,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0147,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,65
+L0148,Active Customer,Account Management,P2,Customer has at least one valid order,21
+L0149,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0150,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0151,Lost,Win-back,P2,Lead or opportunity is marked as lost,27
+L0152,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,25
+L0153,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 61,61
+L0154,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 59,59
+L0155,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0156,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0157,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0158,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,67
+L0159,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0160,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0161,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0162,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,21
+L0163,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0164,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0165,Active Customer,Account Management,P2,Customer has at least one valid order,12
+L0166,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0167,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0168,Active Customer,Account Management,P2,Customer has at least one valid order,19
+L0169,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0170,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0171,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0172,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,49
+L0173,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 69,69
+L0174,Renewal,Renewals,P1,Contract expires within the next 90 days,21
+L0175,At Risk,Service,P1,Customer has high-severity open support tickets,17
+L0176,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0177,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0178,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 69,69
+L0179,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 71,71
+L0180,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 65,65
+L0181,Active Customer,Account Management,P2,Customer has at least one valid order,4
+L0182,Active Customer,Account Management,P2,Customer has at least one valid order,34
+L0183,Lost,Win-back,P2,Lead or opportunity is marked as lost,27
+L0184,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0185,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 71,71
+L0186,MQL,Marketing Nurture,P2,Marketing engagement score is 42,42
+L0187,Active Customer,Account Management,P2,Customer has at least one valid order,12
+L0188,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0189,New Lead,Marketing Nurture,P3,New lead with engagement score 6,6
+L0190,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 55,55
+L0191,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 51,51
+L0192,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0193,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0194,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,4
+L0195,SQL,Enterprise Sales,P2,Sales-qualified lead with engagement score 55,55
+L0196,Active Customer,Account Management,P2,Customer has at least one valid order,4
+L0197,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,65
+L0198,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0199,Lost,Win-back,P2,Lead or opportunity is marked as lost,25
+L0200,Active Customer,Account Management,P2,Customer has at least one valid order,22
+L0201,Lost,Win-back,P2,Lead or opportunity is marked as lost,25
+L0202,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0203,Active Customer,Account Management,P2,Customer has at least one valid order,32
+L0204,New Lead,Marketing Nurture,P3,New lead with engagement score 2,2
+L0205,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 69,69
+L0206,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0207,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 47,47
+L0208,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0209,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0210,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,27
+L0211,MQL,Marketing Nurture,P2,Marketing engagement score is 40,40
+L0212,Renewal,Renewals,P1,Contract expires within the next 90 days,27
+L0213,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 51,51
+L0214,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 59,59
+L0215,Lost,Win-back,P2,Lead or opportunity is marked as lost,15
+L0216,Lost,Win-back,P2,Lead or opportunity is marked as lost,17
+L0217,Opportunity,Enterprise Sales,P2,Customer has an active sales opportunity,67
+L0218,Active Customer,Account Management,P2,Customer has at least one valid order,27
+L0219,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0220,MQL,Marketing Nurture,P2,Marketing engagement score is 34,34
+L0221,Lost,Win-back,P2,Lead or opportunity is marked as lost,2
+L0222,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,47
+L0223,Opportunity,Enterprise Sales,P2,Customer has an active sales opportunity,61
+L0224,Active Customer,Account Management,P2,Customer has at least one valid order,27
+L0225,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0226,Opportunity,Enterprise Sales,P2,Customer has an active sales opportunity,49
+L0227,SQL,Inside Sales,P2,Sales-qualified lead with engagement score 47,47
+L0228,At Risk,Service,P1,Customer has high-severity open support tickets,4
+L0229,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0230,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,10
+L0231,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0232,New Lead,Marketing Nurture,P3,New lead with engagement score 4,4
+L0233,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,71
+L0234,Active Customer,Account Management,P2,Customer has at least one valid order,2
+L0235,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0236,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0237,Dormant,Reactivation,P3,Lead is disqualified or inactive for more than 90 days,2
+L0238,New Lead,Marketing Nurture,P3,New lead with engagement score 0,0
+L0239,Opportunity,Inside Sales,P2,Customer has an active sales opportunity,61
+L0240,Onboarding,Customer Success,P1,Customer has purchased a subscription recently,4

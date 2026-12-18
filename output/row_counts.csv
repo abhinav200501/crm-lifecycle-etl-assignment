@@ -1,0 +1,14 @@
+stage,row_count
+leads_extracted,259
+activities_extracted,963
+opportunities_extracted,99
+orders_extracted,68
+tickets_extracted,82
+leads_after_validation_and_dedup,240
+activities_clean,942
+opportunities_clean,99
+orders_clean,66
+tickets_clean,81
+rejects_total,43
+leads_classified,240
+leads_routed,240
